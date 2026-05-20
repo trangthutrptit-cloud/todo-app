@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="noise"></div>
+
+  <div class="container">
+    <header class="header">
+      <div class="header-label">TASK MANAGER</div>
+      <h1 class="title">Công việc<br /><span class="title-accent">hôm nay</span></h1>
+      <div class="header-stats">
+        <div class="stat">
+          <span class="stat-number" id="totalCount">0</span>
+          <span class="stat-label">Tổng</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" id="doneCount">0</span>
+          <span class="stat-label">Xong</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="input-section">
+      <div class="input-wrapper">
+        <span class="input-icon">✦</span>
+        <input
+          type="text"
+          id="taskInput"
+          class="task-input"
+          placeholder="Thêm công việc mới..."
+          autocomplete="off"
+        />
+        <button class="add-btn" id="addBtn">
+          <span>Thêm</span>
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+            <path d="M8 2v12M2 8h12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="list-header">
+      <span class="list-label">DANH SÁCH</span>
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+
+    <ul class="task-list" id="taskList">
+      <li class="empty-state" id="emptyState">
+        <div class="empty-icon">◎</div>
+        <p>Chưa có công việc nào.<br/>Hãy thêm việc cần làm!</p>
+      </li>
+    </ul>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
